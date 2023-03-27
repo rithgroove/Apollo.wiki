@@ -34,7 +34,7 @@ Army cost is the cost for including this unit into a warbands. By default usuall
 
 Each unit will have a certain summoning cost to be spawned into the map. If a unit is killed, it can be summoned back usign the summoning cost. Usually it will have a certain elemental type energy that needs to be spent. For example goblins will have green color or something like that.
 
-### 1.3 Unit tags
+## 1.3 Unit tags
 
 Each units will have tags. Tags can be anything, but the main points is that each tags will have a label and value. While these tags aren't going to affect directly, some skill react to these tags. 
 
@@ -46,26 +46,42 @@ For example:
 | Race    | Human    |
 | Faction | Morhaven |
 
-### 1.4 Unit Stats
+## 1.4 Unit Stats
 
 There are several stats that the units have. This will diferent from one characters to another characters but most of the stats will be under 100 points. 
 
 Basic stats that all units will have:
-| Stats name | Type     |
-|------------|----------|
-| Name       | String   |
-| HP         | Int      |
-| Move Speed | Int      |
-| Armor      | Int      |
-|            | Int      |
-| HP         | Int      |
-| HP         | Int      |
-| HP         | Int      |
+| Stats name      | Type     |
+|-----------------|----------|
+| Name            | String   |
+| HP              | Int      |
+| Move Speed      | Int      |
+| Armor           | Int      |
+| Action Points   | Int      |
+| Meele ATK       | Int      |
+| Meele Distance  | Int      |
+| Range ATK       | Int      |
+| Range Distance  | Vector2  |
 
+## 1.5 Unit Upgrades
 
-### 1.5 Unit Upgrades
+Each unit will have upgrades, and this upgrades is bought by in game currency. Each upgrades will raise the unit army cost, which means unit will became more expensive to host / to summon.
 
- Unit have skills
-- Unit have stats 
-- Unit have sprites
-- Unit can level up / upgraded
+## 1.6 Unit Skills
+
+### 1.6.1 Default Skill
+
+Most of the unit will have default skills. These common skills that used in this game are as follows:
+- Move, cost (1 of any element) 
+- Attack (defined by stats) (usually cost1) 
+- Ranged Attack (defined by stats)  (usually cost1) 
+
+### 1.6.1 Active skills
+
+Active skills are different type of action that requires energy to triggers. For example, A knight heavy strike requires 2 generic energy and deals twice the damage of normal attack. 
+
+### 1.6.2 Passive skills
+
+Passive skills are default skills that does not requires energy to activate. 
+Some of these skills will have prequisite to trigger, other skills is always active. 
+Some skills are provides aura etc. 
