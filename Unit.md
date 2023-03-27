@@ -4,6 +4,8 @@ This page  will explain about units and all the documentation from the conceptua
 
 # 1 Definition and list of features for units
 
+Unit is a representation of a character in the game. This means if a player wanted to spawn two of the same unit, the player needs to have two of the unit. For example, If a player wanted to deploy two assassins, they will need to own two assassins characters. Character can be recruited using in game currency. 
+
 ## 1.1 Unit Type
 
 There are two types of units by their type:
@@ -32,9 +34,38 @@ Army cost is the cost for including this unit into a warbands. By default usuall
 
 Each unit will have a certain summoning cost to be spawned into the map. If a unit is killed, it can be summoned back usign the summoning cost. Usually it will have a certain elemental type energy that needs to be spent. For example goblins will have green color or something like that.
 
+### 1.3 Unit tags
 
-- Unit have skills
+Each units will have tags. Tags can be anything, but the main points is that each tags will have a label and value. While these tags aren't going to affect directly, some skill react to these tags. 
+
+For example:
+
+| Label   | Value    |
+|---------|----------|
+| Class   | Knight   |
+| Race    | Human    |
+| Faction | Morhaven |
+
+### 1.4 Unit Stats
+
+There are several stats that the units have. This will diferent from one characters to another characters but most of the stats will be under 100 points. 
+
+Basic stats that all units will have:
+| Stats name | Type     |
+|------------|----------|
+| Name       | String   |
+| HP         | Int      |
+| Move Speed | Int      |
+| Armor      | Int      |
+|            | Int      |
+| HP         | Int      |
+| HP         | Int      |
+| HP         | Int      |
+
+
+### 1.5 Unit Upgrades
+
+ Unit have skills
 - Unit have stats 
-- Unit represent a single characters
 - Unit have sprites
 - Unit can level up / upgraded
