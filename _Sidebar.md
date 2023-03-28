@@ -5,3 +5,4 @@
     - [[Obstacle|Obstacle]]
     - [[Map|Map]]
     - [[Skill|Skill]]
+    - [[Buff and Debuff|Buff and Debuff]]
