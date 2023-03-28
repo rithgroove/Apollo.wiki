@@ -25,6 +25,10 @@ Here are some of the characteristics :
 
     This means that some units can interact with the obstacle. 
 
+- all obstacle have size
+
+    by default is 1x1
+
 # 2. Obstacle list
 
 ## 2.1 Main Spawning Gate
