@@ -29,7 +29,7 @@ Here are some of the characteristics :
 
 ## 2.1 Main Spawning Gate
 
--- Characteristic --
+**Characteristic:**
 - Owned by player
 - Have HP
 - Can be destroyed 
@@ -38,7 +38,7 @@ Here are some of the characteristics :
 
 ## 2.2 Secondary Spawning Gate
 
--- Characteristic --
+**Characteristic:** 
 - Owned by player
 - Have HP
 - Can be destroyed 
