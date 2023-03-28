@@ -3,3 +3,4 @@
     - [[Energy|Energy]]
     - [[Unit|Unit]]
     - [[Obstacle|Obstacle]]
+    - [[Map|Map]]
