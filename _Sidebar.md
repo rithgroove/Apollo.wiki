@@ -4,3 +4,4 @@
     - [[Unit|Unit]]
     - [[Obstacle|Obstacle]]
     - [[Map|Map]]
+    - [[Skill|Skill]]
