@@ -5,6 +5,8 @@ The Model-View-Controller (MVC) design pattern is a popular architecture for bui
 
 ## Entity
 
+_Main article : [[Link|Entity]]_
+
 One thing that people often forgot in MVC is Entity. Entity is a representation of the in game objects. Tile, Units, Skills, Buff, Debuff are all Entities. All of this entities will be contained inside a model.
 
 ## Model
