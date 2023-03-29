@@ -8,4 +8,5 @@
     - [[Buff and Debuff|Buff and Debuff]]
 - [[The game engine|Apollo engine]]
     - [[MVC|Entity Model View Controller]]
+        - [[Entity|Entity]]
     - [[Main Loop|Main Loop]]
