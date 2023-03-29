@@ -9,4 +9,5 @@
 - [[The game engine|Apollo engine]]
     - [[MVC|Entity Model View Controller]]
         - [[Entity|Entity]]
+        - [[Model|Model]]
     - [[Main Loop|Main Loop]]
