@@ -102,7 +102,7 @@ A tile is a basic entity that represents a single cell on the game map. Each til
 
     Sets the obstacle flag for the tile to the specified value (true = obstacle, false = no obstacle).
 
--IsPassable()
+- IsPassable()
 
-    Returns whether the tile contains an obstructed or not.
+    Returns whether the tile can be passed by unit or not.
 
