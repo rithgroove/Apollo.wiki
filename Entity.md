@@ -15,6 +15,8 @@ The game map is a grid of tiles that represents the game world. Have array of Un
 
 ## Tile
 
+_Main article : [[link|Tile Entity]]_
+
 Each tile on the map has properties such as terrain type, is_passable, and movement cost.
 
 ## Unit
