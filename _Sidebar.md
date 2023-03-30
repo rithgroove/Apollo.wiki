@@ -21,4 +21,5 @@
             - [[(WIP) Command Entity|Command Entity]]
             - [[(WIP) (Tentative) Game State Entity|Game State Entity]]
         - [[Model|Model]]
+        - [[Controller|Controller]]
     - [[Main Loop|Main Loop]]
