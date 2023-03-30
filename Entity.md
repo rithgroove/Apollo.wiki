@@ -29,9 +29,13 @@ A player entity represents a player in the game, and may have attributes such as
 
 ## Skill
 
+_Main article : [[link|Skill Entity]]_
+
 A skill is a type of action that a unit can perform, such as an attack or a healing ability.
 
 ## Buff 
+
+_Main article : [[link|Buff Entity]]_
 
 A buff is a temporary status effect that modifies a unit's attributes, such as increasing their attack power or movement speed. A debuff is a buff that provides a negative status effect that impairs a unit's attributes, such as reducing their accuracy or preventing them from moving.
 
