@@ -22,9 +22,13 @@ The player entities maintains the state of the player, including name, score, an
 
     a list of the player's available skills.
 
-- Actions
+- Orbs
 
-    the number of actions the player has left in the current turn.
+    The list of orbs the player have. 
+
+- Energy
+
+    The list of floating energy the player have. 
 
 #Methods:
 
@@ -68,13 +72,29 @@ The player entities maintains the state of the player, including name, score, an
 
      Removes a skill from the player's list of skills.
 
-- get_actions(self)
+- add_orb(orbs)
 
-    Returns the number of actions the player has left in the current turn.
+    Add orbs to the orbs list
 
-- set_actions(self, actions)
+- remove_orb(orb)
 
-    Sets the number of actions the player has left in the current turn.
+    remove orbs to the orbs list
+
+- extract_orb(orb)
+
+    gain energy from the orb and change the status to "spent" 
+
+- get_energy(self)
+
+    Returns the list of energy 
+
+- add_energy(list_of_energy)
+
+    Add energies to the energy pool
+
+- spend_energy(list_of_energy)
+
+    Remove the energy from mana pool, if there's not enough energy, we will automatically expends the mana from the orbs. 
 
 - select_unit(self)
 
