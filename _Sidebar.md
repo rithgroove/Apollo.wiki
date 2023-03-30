@@ -12,5 +12,6 @@
             - [[Tile Entity|Tile Entity]]
             - [[Buff Entity|Buff Entity]]
             - [[Skill Entity|Skill Entity]]
+            - [[Obstacle Entity|Obstacle Entity]]
         - [[Model|Model]]
     - [[Main Loop|Main Loop]]
