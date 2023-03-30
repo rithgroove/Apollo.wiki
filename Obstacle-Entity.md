@@ -1,3 +1,14 @@
+# Overview
+
+Obstacles are stationary objects that can block movement and/or line of sight for units on the game map. Obstacles can have different properties such as health, durability, and destructibility. Obstacle will be placed strategically on the game map to create tactical challenges for players.
+
+Responsibilities:
+
+- The Obstacle class is responsible for storing the properties of the obstacle, such as its name, description, position, and health.
+- The class should provide methods to interact with the obstacle, such as taking damage, getting health, and checking if it can be destroyed.
+- The class should also provide methods to query the properties of the obstacle, such as whether it is passable or blocking line of sight for ranged attacks.
+- The class should interact with the game engine to update the state of the obstacle on the game map, such as when it is destroyed or damaged.
+
 
 # Attributes
 
