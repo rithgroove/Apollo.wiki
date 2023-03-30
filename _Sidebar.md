@@ -10,5 +10,6 @@
     - [[MVC|Entity Model View Controller]]
         - [[Entity|Entity]]
             - [[Tile Entity|Tile Entity]]
+            - [[Buff Entity|Buff Entity]]
         - [[Model|Model]]
     - [[Main Loop|Main Loop]]
