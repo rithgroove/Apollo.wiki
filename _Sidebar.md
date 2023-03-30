@@ -18,6 +18,7 @@
             - [[(WIP) Energy Entity|Energy Entity]]
             - [[(WIP) Unit Entity|Unit Entity]]
             - [[(WIP) Map Entity|Map Entity]]
+            - [[(WIP) Command Entity|Command Entity]]
             - [[(WIP) (Tentative) Game State Entity|Game State Entity]]
         - [[Model|Model]]
     - [[Main Loop|Main Loop]]
