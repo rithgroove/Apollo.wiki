@@ -22,4 +22,5 @@
             - [[(WIP) (Tentative) Game State Entity|Game State Entity]]
         - [[Model|Model]]
         - [[Controller|Controller]]
+        - [[View|View]]
     - [[Main Loop|Main Loop]]
