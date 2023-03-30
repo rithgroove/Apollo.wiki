@@ -45,6 +45,9 @@ An item is an object that can be picked up by a unit and used to modify their at
 
 ## Obstacle
 
+
+_Main article : [[link|Obstacle Entity]]_
+
 An obstacle is an object on the map that blocks movement or line of sight, such as a wall or a tree.
 
 ## Player Agent
