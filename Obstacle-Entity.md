@@ -1,6 +1,6 @@
 # Overview
 
-Obstacles are stationary objects that can block movement and/or line of sight for units on the game map. Obstacles can have different properties such as health, durability, and destructibility. Obstacle will be placed strategically on the game map to create tactical challenges for players.
+Obstacles are stationary objects that can block movement and/or line of sight for units on the game map. Obstacles can have different properties such as health, durability, and destructibility. This class will be placed strategically on the game map to create tactical challenges for players.
 
 Responsibilities:
 
