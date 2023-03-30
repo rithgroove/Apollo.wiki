@@ -16,5 +16,6 @@
             - [[Player Entity|Player Entity]]
             - [[(WIP) Orb Entity|Orb Entity]]
             - [[(WIP)Energy Entity|Energy Entity]]
+            - [[(WIP)Unit Entity|Unit Entity]]
         - [[Model|Model]]
     - [[Main Loop|Main Loop]]
