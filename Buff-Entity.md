@@ -24,10 +24,6 @@ The Buff class would typically have the following functions:
 
     The Buff class would support the ability to remove buffs and debuffs from game units. This might occur if a unit is healed, if a debuff is cleansed, or if a buff's duration expires.
 
-- Icon
-
-    The Icon is the image used to be shown in the screen.
-
 # Attributes
 - name
 
