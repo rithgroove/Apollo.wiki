@@ -14,5 +14,7 @@
             - [[Skill Entity|Skill Entity]]
             - [[Obstacle Entity|Obstacle Entity]]
             - [[Player Entity|Player Entity]]
+            - [[Orb Entity|Orb Entity]]
+            - [[Energy Entity|Energy Entity]]
         - [[Model|Model]]
     - [[Main Loop|Main Loop]]
