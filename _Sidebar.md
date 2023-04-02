@@ -15,7 +15,7 @@
             - [[Obstacle Entity|Obstacle Entity]]
             - [[Player Entity|Player Entity]]
             - [[Orb Entity|Orb Entity]]
-            - [[(WIP) Energy Entity|Energy Entity]]
+            - [[Energy Entity|Energy Entity]]
             - [[(WIP) Unit Entity|Unit Entity]]
             - [[(WIP) Map Entity|Map Entity]]
             - [[(WIP) Command Entity|Command Entity]]
