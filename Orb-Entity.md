@@ -20,7 +20,7 @@ The type of energy the orb generated.
 
 The status of orb. 
 
-Methods:
+# Methods
 
 - __init__(self, name,types): 
 
