@@ -10,33 +10,33 @@ The orbs was used to keep track of the amount of energy available to each player
 
 - name [String]
 
-Name of the orb
+    The name of the orb.
 
 - types [Array of EnergyType]
 
-The type of energy the orb generated. 
+    The type of energy the orb generated. 
 
 - status [OrbStatus]
 
-The status of orb. 
+    The status of orb. 
 
 # Methods
 
 - __init__(self, name,types): 
 
-Constructs a new Orb instance with that can produce the energy of the types given.
+    Constructs a new Orb instance with that can produce the energy of the types given.
 
 - harvest _energy(self, selected_type = None): 
 
-Return an energy based on selected type, will return random energy based on the type of energy the orbs generate.
+    Return an energy based on selected type, will return random energy based on the type of energy the orbs generate.
 Will raise an exception if selected type is not a member of the types attribute.
 
 - refresh(self):
 
-A method to refresh the orb, and fill it back with energy. Basically it change status from OrbStatus.SPENT to ready.
+    A method to refresh the orb, and fill it back with energy. Basically it change status from OrbStatus.SPENT to ready.
 This usually called in clean up phase, but some skills might be able to call this function.
 To avoid refershing a ready orb, this will throw exception if the orb does not require refresh.
 
 - have_option(self):
 
-A method to check whether the orb produce multiple types of energy. This is will indicates there will be a energy selection step before the orb produces energy.
+    A method to check whether the orb produce multiple types of energy. This is will indicates there will be a energy selection step before the orb produces energy.
