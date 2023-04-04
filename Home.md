@@ -4,11 +4,22 @@ This game is tactics game concept that I've been developing since I was just an 
 
 # Goal
 
-The main goal is to create a game like Warhammer Underworlds but with customizable units. Based on this, we define several quantifiable goals such as:
+The main goal is to create a small tactical turn based game environment for reinforcement learning. Based on this, we define several quantifiable goals such as:
 
 - Having resource system (Orbs)
-- Player can buy creatures, to explores different side of their builds 
-- Having customizable creatures
-- Having points system like warmachine / warhammer
-- The goal is to design it for multiplayer if possible
-- The main feature is to play against  AI opponents. 
+- Having points system like most of miniature wargames
+- The main feature is to enable researcher to design their own player agents.
+- (tentative)Having customizable creatures 
+
+# Rough Version Planning
+
+- Ver 0 (Alpha)
+    - basic gameplay
+    - obstacle 
+- Ver 1.0 
+    - Fixed warband
+    - obstacle with buff
+- Ver 1.1 
+    - Customizable warband
+    - additional orbs
+
