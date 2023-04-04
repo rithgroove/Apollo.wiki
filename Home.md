@@ -4,10 +4,12 @@
 This game is tactics game concept that I've been developing since I was just an undergrads. The game evolves from XNA game studio, moved to Unity3d, and now, we hopefully we move to Godot (or pygame). The thing is I do hope we could create a basic prototype using python that can be used for reinforcement learning environment.
 
 ![XNA Version circa 2010](https://user-images.githubusercontent.com/7641962/229853149-770f9091-f71a-46d1-83fb-f64313b9f205.jpg)
-*XNA Version Circa 2010*
+
+**XNA Version Circa 2010**
 
 ![Unity Version](https://user-images.githubusercontent.com/7641962/229853186-1f89100d-08cf-41d1-8b09-d7cf920592eb.png)
-*Unity Version Circa 2021*
+
+**Unity Version Circa 2021**
 
 
 # Goal
