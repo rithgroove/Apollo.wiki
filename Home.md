@@ -12,8 +12,3 @@ The main goal is to create a game like Warhammer Underworlds but with customizab
 - Having points system like warmachine / warhammer
 - The goal is to design it for multiplayer if possible
 - The main feature is to play against  AI opponents. 
-
-# Project Timeline
-
-- April 2023 : Focused on documentation and design
-- May 2023 : Development start
