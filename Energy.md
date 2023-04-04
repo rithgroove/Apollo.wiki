@@ -33,7 +33,7 @@ Use case for orbs:
 - Colorless orbs can be infused by certain type of creatures/ commander
 - Players need to have units walk into the tile containing the spawned orbs to claim it.
 
-## 1.2 Energy Pylons
+### 1.2 Energy Pylons
 
 Energy pylons are obstacles that can be farmed for energy. Units within 1 tile of the energy pylons can spent all their remaining action points for harvesting energy. This means that unit can move for 1 generic mana and then harvest the energy from the pylons. 
 
