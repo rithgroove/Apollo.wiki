@@ -2,7 +2,7 @@
 
 The Command entity represents an action that a player can take during their turn in the game. It encapsulates information about the action, such as the type of action, the player who initiated the action, and any targets or parameters associated with the action. The implementation will be as a superclass that have different types of command under it. 
 
-# Responsibilities
+## Responsibilities
 
 - Encapsulating information
 
@@ -16,13 +16,13 @@ The Command entity represents an action that a player can take during their turn
 
     The Command entity can be used to keep a record of all actions taken during the game, which can be useful for debugging and analysis.
 
-Attributes:
+## Attributes
 
 - name: The name of action being taken, such as "move" or "attack".
 - status : The status of the action
 - duration: duration of the action in milliseconds.
 - elapsed: how many time spent on this command
 
-Methods:
+## Methods
 
 execute(elapsed_time): Executes the action represented by the Command entity.
