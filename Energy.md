@@ -44,6 +44,6 @@ Unit That can rebuilds:
 - Magic user 
 - Builder
 
-## 1.3 Creature
+### 1.3 Creature
 
 Some creatures can generate energy, but keep in mind that these creatures occupy the army points. These kind of creature usually aren't strong, at best there will be defensive archetype of this creatures. 
