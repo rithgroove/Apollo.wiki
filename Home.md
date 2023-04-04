@@ -1,7 +1,6 @@
 # Welcome to Project Apollo
 
-This game is tactics game concept that I've been developing since I was just an undergrads. The game evolves from XNA game studio, moved to Unity3d, and now, we move to Godot. The thing is I do hope we could create a basic prototype using Godot Script which is like python (the language that I'm current most familiar with)
-
+This game is tactics game concept that I've been developing since I was just an undergrads. The game evolves from XNA game studio, moved to Unity3d, and now, we hopefully we move to Godot (or pygame). The thing is I do hope we could create a basic prototype using python that can be used for reinforcement learning environment.
 
 # Goal
 
